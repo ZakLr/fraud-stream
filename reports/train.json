@@ -1,0 +1,76 @@
+{
+  "stream_records": 124424,
+  "unique_payments": 61909,
+  "duplicate_payment_records": 606,
+  "fraud_payments": 1382,
+  "fraud_rate": 0.02232,
+  "payments_by_pattern": {
+    "card_testing": 847,
+    "collusive_merchant": 321,
+    "mule_cashout": 140,
+    "account_takeover": 74
+  },
+  "v1": {
+    "as_of_day": 50,
+    "threshold": 0.554,
+    "split": {
+      "fit": [
+        0,
+        30
+      ],
+      "calib": [
+        30,
+        36
+      ],
+      "thr": [
+        36,
+        43
+      ],
+      "as_of": 50
+    }
+  },
+  "v2": {
+    "as_of_day": 102,
+    "threshold": 0.029,
+    "split": {
+      "fit": [
+        0,
+        75
+      ],
+      "calib": [
+        75,
+        82
+      ],
+      "thr": [
+        82,
+        89
+      ],
+      "as_of": 102
+    }
+  },
+  "promotion_check": {
+    "window_days": [
+      89,
+      95
+    ],
+    "champion": {
+      "model_version": "v1",
+      "threshold": 0.554,
+      "pr_auc": 0.6236028337342793,
+      "recall_at_review_rate": 0.573170731707317,
+      "reviewed": 42,
+      "money_cost_cents": 468138
+    },
+    "candidate": {
+      "model_version": "v2",
+      "threshold": 0.029,
+      "pr_auc": 0.712686608867019,
+      "recall_at_review_rate": 0.6707317073170732,
+      "reviewed": 155,
+      "money_cost_cents": 236448
+    },
+    "promoted": true
+  },
+  "champion": "v2",
+  "seconds": 6.3
+}

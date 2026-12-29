@@ -1,0 +1,12 @@
+{
+  "records_total": 124424,
+  "kill_requested_at_seq": 74654,
+  "worker_finished_before_kill": false,
+  "killed_after_logged_seq": 75999,
+  "snapshot_seq": 73999,
+  "entries_replayed_from_log": 2000,
+  "payments_checked": 61909,
+  "feature_mismatches_after_recovery": 0,
+  "state_digest_matches_uninterrupted_run": true,
+  "seconds": 14.1
+}

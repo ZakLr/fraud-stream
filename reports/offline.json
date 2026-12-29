@@ -1,0 +1,79 @@
+{
+  "test_window_days": [
+    95,
+    110
+  ],
+  "test_payments": 7765,
+  "test_fraud": 204,
+  "review_rate": 0.02,
+  "models": {
+    "v1": {
+      "model_version": "v1",
+      "threshold": 0.554,
+      "pr_auc": 0.7353103269059904,
+      "recall_at_review_rate": 0.6813725490196079,
+      "reviewed": 133,
+      "money_cost_cents": 618128,
+      "rule_money_cost_cents": 566706,
+      "money_saved_vs_rule_cents": -51422
+    },
+    "v2": {
+      "model_version": "v2",
+      "threshold": 0.029,
+      "pr_auc": 0.783521440278904,
+      "recall_at_review_rate": 0.7205882352941176,
+      "reviewed": 439,
+      "money_cost_cents": 337743,
+      "rule_money_cost_cents": 566706,
+      "money_saved_vs_rule_cents": 228963
+    }
+  },
+  "champion": "v2",
+  "new_pattern": {
+    "v1": {
+      "mule_payments_in_test": 25,
+      "mule_recall_at_threshold": 0.0
+    },
+    "v2": {
+      "mule_payments_in_test": 25,
+      "mule_recall_at_threshold": 0.64
+    }
+  },
+  "parity_all_payments": {
+    "payments": 61909,
+    "mismatched_payments": 0,
+    "mismatched_values": 0,
+    "max_abs_diff": 0.0
+  },
+  "leaky_build": {
+    "honest_pr_auc": 0.7353,
+    "leaky_pr_auc": 0.9523,
+    "inflation_points": 0.217,
+    "inflation_ratio": 1.3,
+    "leaky_recall_at_review_rate": 0.7451,
+    "honest_recall_at_review_rate": 0.6814,
+    "pr_auc_check": 0.9523
+  },
+  "drift_test_window": {
+    "feature_psi": {
+      "cnt_1m": 0.0,
+      "sum_cents_1m": 0.0,
+      "dist_merch_1m": 0.0,
+      "cnt_1h": 0.0,
+      "sum_cents_1h": 0.0,
+      "dist_merch_1h": 0.0,
+      "cnt_24h": 0.0007,
+      "sum_cents_24h": 0.0032,
+      "dist_merch_24h": 0.0004,
+      "cnt_7d": 0.0077,
+      "sum_cents_7d": 0.0039,
+      "dist_merch_7d": 0.0029,
+      "secs_since_last": 0.003,
+      "amount_cents": 0.0068,
+      "hour": 0.0022,
+      "fraud_labels_7d": 0.0
+    },
+    "score_psi": 0.0056
+  },
+  "seconds": 7.4
+}
